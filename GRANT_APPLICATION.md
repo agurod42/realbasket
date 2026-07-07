@@ -8,16 +8,16 @@ Fields marked `⚠️ FILL` need Agu's personal data before submitting.
 ## Step 1: Basics
 
 **Project Title**
-> Realmint Baskets — risk-scored RWA baskets for the Solana agent economy
+> RealBasket — an agent that builds & sells scored RWA baskets on Solana
 
 **One Line Description**
-> A Solana Agent Kit plugin that turns a plain-English mandate ("$200 of safe tokenized-treasury exposure") into a diversified basket of tokenized RWAs — scored by Realmint's live risk engine, executed via Jupiter, shareable as a one-tap Blink, and payable per-query by other agents via x402.
+> An agent that builds scored baskets of tokenized real-world assets on Solana — Realmint scoring, Jupiter execution, one-tap Blinks, x402 pay-per-query.
 
 **TG username**
-> ⚠️ FILL — t.me/&lt;username&gt;
+> t.me/agurod42
 
 **Wallet Address**
-> ⚠️ FILL — Solana wallet
+> 3rr8oFYpo19A1iRnL29GW8TAWFdGtCJX6H2a5RHUjz4q
 
 ---
 
@@ -33,19 +33,19 @@ Fields marked `⚠️ FILL` need Agu's personal data before submitting.
 >
 > **Already working at application time** (repo attached): the plugin scaffold with all four actions (`BUILD_RWA_BASKET`, `GET_BASKET_SCORE`, `EXECUTE_RWA_BASKET`, `MINT_BASKET_BLINK`), deterministic mandate parser + basket construction with 13 passing unit tests, and a runnable end-to-end demo that builds a scored basket and fetches **live Jupiter mainnet quotes** per leg ($200 USDC → 175.59 USDY at 0.0013% price impact). The demo also shows the engine rejecting a pump.fun impersonator (composite 9/100) with an explanation — the core safety property, demonstrated.
 
-**Deadline (Asia/Calcutta)**
-> ⚠️ CONFIRM — suggested: 2026-07-28 (3 weeks from kickoff)
+**Deadline (America/Montevideo)**
+> July 28, 2026
 
 **Proof of Work**
 
 > - **Realmint, live in production**: realmint.io · app.realmint.io · api.realmint.io · mcp.realmint.io (MCP server, 8 public catalog tools + 6 OAuth-gated trade tools) · auth.realmint.io (self-hosted OAuth). 1,789 commits since 2026-02-25 in the main repo alone (API and web submodules excluded). `@realmint/sdk` published on npm. Executes RWA buys on Base + Polygon today.
 > - **Solana groundwork already in the production engine**: Jupiter routing provider, Solana RPC/SPL/tx modules and a CCTP relayer path exist in Realmint's API codebase — this grant surfaces them to agents rather than building from zero.
 > - **x402 in production on EVM**: api.realmint.io/v1/route/x402-buy settles per-query USDC payments via the Coinbase CDP facilitator on Base today; the plugin ports this proven flow to SVM.
-> - **This scaffold** (repo: ⚠️ FILL github.com/agurod42/&lt;repo&gt;): built AI-first in a single session (transcript attached), compiles clean, 13/13 tests, live Jupiter quotes in the demo.
+> - **This scaffold** (repo: github.com/agurod42/realbasket): built AI-first in a single session (transcript attached), compiles clean, 13/13 tests, live Jupiter quotes in the demo.
 > - **Track record**: solo founder/engineer, Techstars alum, featured in CoinTelegraph & Forbes. Built MetaSoccer (token to $16M FDV; ConsenSys/Protocol Labs/Techstars-backed; 50k+ users) and a recruitment platform to 1M+ MAU. GitHub: github.com/agurod42 · agu.uy
 
 **Personal X Profile**
-> ⚠️ FILL — x.com/&lt;handle&gt;
+> x.com/agurod42
 
 **Personal GitHub Profile**
 > github.com/agurod42

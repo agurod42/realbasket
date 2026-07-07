@@ -25,6 +25,10 @@
   ],
   "author": "Agu Rodríguez <me@agu.uy> (https://agu.uy)",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agurod42/realbasket.git"
+  },
   "dependencies": {
     "solana-agent-kit": "^2.0.10",
     "zod": "^3.24.2"
