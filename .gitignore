@@ -1,0 +1,16 @@
+# deps / build
+node_modules/
+dist/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# grant attachments (uploaded to the form, not the repo)
+claude-session.jsonl
+codex-session.jsonl
+
+# misc
+.DS_Store
+*.log

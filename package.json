@@ -1,0 +1,41 @@
+{
+  "name": "@realmint/solana-agent-kit-plugin",
+  "version": "0.1.0",
+  "description": "Realmint Baskets plugin for Solana Agent Kit — turn a plain-English mandate into a risk-scored basket of tokenized RWAs, executed via Jupiter and distributed as a Blink",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "tsx demo/demo.ts"
+  },
+  "keywords": [
+    "solana",
+    "solana-agent-kit",
+    "rwa",
+    "realmint",
+    "jupiter",
+    "blinks",
+    "x402"
+  ],
+  "author": "Agu Rodríguez <me@agu.uy> (https://agu.uy)",
+  "license": "MIT",
+  "dependencies": {
+    "solana-agent-kit": "^2.0.10",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
